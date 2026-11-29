@@ -104,7 +104,7 @@ We support datasets from both [IMAvatar](https://github.com/zhengyuf/IMavatar) a
 
 We use publicly available datasets from [INSTA](https://github.com/Zielon/INSTA), [PointAvatar](https://github.com/zhengyuf/PointAvatar/tree/master), [Emotalk3D](https://nju-3dv.github.io/projects/EmoTalk3D/). and [NerFace](https://github.com/gafniguy/4D-Facial-Avatars). To access the Emotalk3D dataset, please request [here](https://nju-3dv.github.io/projects/EmoTalk3D/static/license/LicenseAgreement_EmoTalk3D.pdf).
 
-*We provide processed datasets for two case: bala in INSTA and yufeng in IMAvatar in this [link](https://box.nju.edu.cn/f/5a502b0628bb477b8618/). ~~More processed datasets will be released soon.~~*
+*We provide processed datasets for two case: bala in INSTA and yufeng in IMAvatar in these links: [IMAvatar](https://box.nju.edu.cn/d/a605e4f7772646908796/) and [INSTA](https://box.nju.edu.cn/d/d11709c346964436b316/). ~~More processed datasets will be released soon.~~*
 
 ## NeRSemble Benchmark
 

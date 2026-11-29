@@ -99,7 +99,7 @@
 
 我们使用了来自 [INSTA](https://github.com/Zielon/INSTA)、[PointAvatar](https://github.com/zhengyuf/PointAvatar/tree/master)、[Emotalk3D](https://nju-3dv.github.io/projects/EmoTalk3D/) 和 [NerFace](https://github.com/gafniguy/4D-Facial-Avatars) 的公开数据集。要访问 Emotalk3D 数据集，请在 [这里](https://nju-3dv.github.io/projects/EmoTalk3D/static/license/LicenseAgreement_EmoTalk3D.pdf) 申请。
 
-*我们提供两个受试者预处理好的数据集的[下载链接](https://box.nju.edu.cn/f/5a502b0628bb477b8618/)：INSTA中的bala和IMAvatar中的yufeng。~~更多的预处理数据集将很快发布。~~*
+*我们提供两个受试者预处理好的数据集的下载链接（[IMAvatar 版](https://box.nju.edu.cn/d/a605e4f7772646908796/)、[INSTA 版](https://box.nju.edu.cn/d/d11709c346964436b316/)）：INSTA中的bala和IMAvatar中的yufeng。~~更多的预处理数据集将很快发布。~~*
 
 ## NeRSemble Benchmark
 
